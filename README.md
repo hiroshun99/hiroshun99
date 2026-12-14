@@ -1,6 +1,6 @@
 # Shun Hiroi
 
-筋トレの記録、家計管理、情報整理。毎日の「ちょっと面倒」を減らすWebアプリを作っています。
+筋トレの記録、家計管理、情報整理。毎日のちょっと面倒を減らすWebアプリを作っています。
 
 [LinkedIn](https://www.linkedin.com/in/shun-hiroi-b50008271/)
 

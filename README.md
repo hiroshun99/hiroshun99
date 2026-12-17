@@ -14,7 +14,7 @@
 
 バーコードや栄養成分表の写真から食事を記録し、カロリー・PFC（たんぱく質・脂質・炭水化物）や体重の推移を振り返れます。
 
-[公開アプリ（要ログイン）](https://shokucho.vercel.app/)
+[公開アプリ（要ログイン）](https://shokucho.vercel.app/) ｜ [ソースコード](https://github.com/hiroshun99/calomate-source)
 
 ### [家計簿](https://kakeibo-home.vercel.app) ｜ カード利用の自動記録と予算管理
 
